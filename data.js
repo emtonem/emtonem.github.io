@@ -18,7 +18,7 @@ const PORTFOLIO = {
 
   about: [
     "Hi, I'm Shugyla! I study Robotics and Mechatronics at Kazakh-British Technical University (KBTU) in Almaty.",
-    "I like building robots from start to finish: designing the mechanism in CAD, wiring the electronics and writing the code. I'm most interested in agricultural robotics, motion control and computer vision.",
+    "I like building robots from start to finish: designing the mechanism in CAD, wiring the electronics and writing the code. I'm most interested in agricultural robotics, motion control, computer vision and voice-controlled robots.",
   ],
 
   projects: [
@@ -41,11 +41,18 @@ const PORTFOLIO = {
       link: "https://github.com/emtonem",
     },
     {
-      title: "EVE",
-      note: "",
-      description: "A small robot I designed in Autodesk Fusion 360. It has a round head with a front window, a rounded body with side arms, and a circular base.",
-      points: [],
-      tags: ["Robotics", "Fusion 360", "3D design"],
+      title: "EVE: Voice Assistant Robot",
+      note: "Team project · in progress",
+      description: "A small talking robot inspired by EVE from WALL-E. She listens, answers spoken questions in English with a robotic voice, reads ecology news, and shows her mood with glowing blue eyes.",
+      points: [
+        "Raspberry Pi 5 brain: a USB microphone feeds Whisper.cpp speech recognition, and a Piper voice with a custom robot filter does the speaking",
+        "Answers from her own knowledge file first, falls back to a cloud AI, and saves new answers so she knows them next time",
+        "Reads ecology headlines word for word from trusted RSS feeds; the AI never rewrites them",
+        "WALL-E style eyes (blinking, breathing, looking around) on an ESP32-C6 colour display over UART",
+        "3 servos move her arms and neck on fixed voice commands only, so the AI can never move a servo",
+        "Body designed in Autodesk Fusion 360; the voice pipeline works on a laptop, and full-robot testing on the Pi is next",
+      ],
+      tags: ["Raspberry Pi 5", "Python", "Whisper", "Piper TTS", "ESP32-C6", "Servos", "Fusion 360"],
       images: [
         { src: "assets/eve/model.png", caption: "EVE 3D model (Fusion 360)" },
       ],
@@ -63,8 +70,9 @@ const PORTFOLIO = {
   ],
 
   skills: {
-    "Programming": ["Python", "C / C++"],
-    "Hardware": ["Raspberry Pi", "ESP32 / Arduino", "Stepper motors & drivers", "Servos", "UART / serial"],
+    "Programming": ["Python", "C / C++ (Arduino)"],
+    "AI & Voice": ["Speech recognition (Whisper)", "Text-to-speech (Piper)", "LLM APIs"],
+    "Hardware": ["Raspberry Pi", "ESP32 / Arduino", "Stepper motors & drivers", "Servos", "Displays", "UART / serial"],
     "Design & Tools": ["Autodesk Fusion 360", "3D printing", "Git & GitHub"],
   },
 
