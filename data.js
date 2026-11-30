@@ -43,10 +43,12 @@ const PORTFOLIO = {
     {
       title: "EVE",
       note: "",
-      description: "A robot built from the ground up: mechanical design, electronics and control software.",
+      description: "A small robot I designed in Autodesk Fusion 360. It has a round head with a front window, a rounded body with side arms, and a circular base.",
       points: [],
-      tags: ["Robotics", "Embedded", "C++"],
-      images: [],
+      tags: ["Robotics", "Fusion 360", "3D design"],
+      images: [
+        { src: "assets/eve/model.png", caption: "EVE 3D model (Fusion 360)" },
+      ],
       link: "https://github.com/emtonem",
     },
     {

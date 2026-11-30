@@ -80,9 +80,10 @@ main p { margin: 0 0 12px; }
 .project ul { margin: 0 0 14px; padding-left: 20px; }
 .project li { margin-bottom: 4px; }
 .images { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
+.images:has(> a:only-child) { grid-template-columns: minmax(0, 340px); }
 .images a { display: block; color: var(--muted); font-size: .82rem; }
 .images img {
-  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain;
   border: 1px solid var(--line); border-radius: 8px; background: #fff; margin-bottom: 4px;
 }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
