@@ -5,16 +5,7 @@
   --line: #e5e7eb;
   --soft: #f4f5f7;
   --accent: #2f6fdf;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #111418;
-    --text: #e6e8eb;
-    --muted: #9aa3ad;
-    --line: #2a2f36;
-    --soft: #1a1e24;
-    --accent: #6ea2ff;
-  }
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }

@@ -7,7 +7,7 @@ Personal portfolio of Shugyla Aimyrzakyzy, a Robotics & Mechatronics student at 
 ## Features
 - Simple two-column layout: a profile sidebar next to the About, Projects, Skills and Education sections
 - Project images that open full size when clicked
-- Follows the device's light or dark mode
+- Bright, light background
 - Works on phones, tablets and desktops
 - All content in one file (`data.js`)
 
