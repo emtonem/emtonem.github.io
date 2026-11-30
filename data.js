@@ -38,7 +38,7 @@ const PORTFOLIO = {
         { src: "assets/railcam/carriage.png", caption: "Carriage and camera head" },
         { src: "assets/railcam/block-diagram.png", caption: "System diagram" },
       ],
-      link: "https://github.com/emtonem",
+      link: "https://github.com/emtonem/railcam-crop-inspection-robot",
     },
     {
       title: "EVE: Voice Assistant Robot",
@@ -59,6 +59,19 @@ const PORTFOLIO = {
       link: "https://github.com/emtonem",
     },
     {
+      title: "Line Following Robot",
+      note: "Team project · 3 students",
+      description: "An autonomous robot that follows a black line on a white surface, steering smoothly in real time.",
+      points: [
+        "ESP32 reads an Amperka Octoliner 8-channel infrared sensor array over I²C",
+        "Line position from a weighted average of active sensors; keeps the last error if the line is lost",
+        "PD controller (Kp = 0.24, Kd = 0.105) sets left and right motor PWM for smooth differential steering",
+      ],
+      tags: ["ESP32", "C++ (Arduino)", "PD control", "IR sensors", "DC motors"],
+      images: [],
+      link: "https://github.com/emtonem/line-following-robot",
+    },
+    {
       title: "Personal Portfolio",
       note: "",
       description: "This website, built with HTML, CSS and JavaScript and hosted on GitHub Pages.",
@@ -71,6 +84,7 @@ const PORTFOLIO = {
 
   skills: {
     "Programming": ["Python", "C / C++ (Arduino)"],
+    "Control": ["PID / PD control", "Motion control & acceleration ramps"],
     "AI & Voice": ["Speech recognition (Whisper)", "Text-to-speech (Piper)", "LLM APIs"],
     "Hardware": ["Raspberry Pi", "ESP32 / Arduino", "Stepper motors & drivers", "Servos", "Displays", "UART / serial"],
     "Design & Tools": ["Autodesk Fusion 360", "3D printing", "Git & GitHub"],
