@@ -5,12 +5,10 @@ Personal portfolio of Shugyla Aimyrzakyzy, a Robotics & Mechatronics student at 
 **Live site:** https://emtonem.github.io
 
 ## Features
-- Light/dark mode toggle (it remembers your choice)
-- Typing animation, scroll-reveal animations, animated skill bars and counters
-- Project cards you can filter by category
-- Education timeline and achievements list
-- Contact form that opens the visitor's email app
-- Responsive layout for phones, tablets and desktops
+- Simple two-column layout: a profile sidebar next to the About, Projects, Skills and Education sections
+- Project images that open full size when clicked
+- Follows the device's light or dark mode
+- Works on phones, tablets and desktops
 - All content in one file (`data.js`)
 
 ## 1. Personalize it
