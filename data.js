@@ -7,7 +7,7 @@ const PORTFOLIO = {
   role: "Robotics & Mechatronics Student",
   location: "Almaty, Kazakhstan",
   university: "Kazakh-British Technical University",
-  photo: "",                         // e.g. "assets/me.jpg" — leave "" to show initials
+  photo: "assets/me.webp",           // leave "" to show initials
   cv: "",                            // e.g. "assets/cv.pdf" — leave "" to hide
 
   links: {
